@@ -8,6 +8,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [0.1.0] - 2026-12-21
 
+## [0.1.0] - 2026-12-21
+
 ### Added
 
 - Readers for ChatGPT, Claude and Gemini exports and Claude Code and Codex session logs, reading every
